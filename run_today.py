@@ -11,4 +11,4 @@ if not items:
 for it in items:
     if not it.get("dogrulandi"):
         print("ATLANDI (doğrulanmadı):", it["id"]); continue
-    subprocess.run([sys.executable, "build_video.py", it["id"]], check=True)
+    subprocess.run([sys.executable, "cartoon.py" if it.get("sahneler") else "build_video.py", it["id"]], check=True)

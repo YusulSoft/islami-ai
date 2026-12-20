@@ -1,358 +1,3265 @@
 [
-  {
-    "id": "2026-12-20-hikaye-00",
-    "tarih": "2026-12-20",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir adam, yolda yürürken elinde ekmek taşıyan küçük bir çocuk gördü. Çocuk, ekmeği kapının önündeki aç köpeğe uzattı. Adam sordu: Kendin yemeyecek misin? Çocuk gülümsedi: Annem, doyuran doyar, dedi. Adam o akşam eve dönerken cebindeki parayı sokaktaki ihtiyaç sahibine verdi ve kalbinin hafiflediğini hissetti.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-21-hikaye-01",
-    "tarih": "2026-12-21",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Yaşlı bir bakkal, her akşam veresiye defterinden birkaç sayfa yırtıp sobaya atardı. Oğlu sordu: Baba, alacaklarımız boşa gitmiyor mu? Bakkal gülümsedi: Evladım, fakirin borcunu defterde tutmam. Ben onu Allah'a havale ederim. Yıllar sonra o mahallede en bereketli dükkân hep onunki oldu.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-22-hikaye-02",
-    "tarih": "2026-12-22",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Genç bir doktor, nöbette yorgunluktan ağlayacak hale geldi. Yaşlı hemşire omzuna dokundu: Hatırla, bugün birinin duasını aldın mı? Doktor düşündü. Sabah, ameliyat ettiği çocuğun annesi ona sarılıp teşekkür etmişti. O gün anladı: Yorgunluk geçer, edilen dua kalır.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-22-hadis-niyet",
-    "tarih": "2026-12-22",
-    "tur": "hadis",
-    "kaynak": "Buhârî, Bed'ü'l-vahy 1; Müslim, İmâre 155",
-    "metin": "Yapılan işler niyetlere göre değerlenir. Herkes yaptığı işin karşılığını niyetine göre alır.",
-    "dogrulandi": false,
-    "not": "Kitap/bab referansı teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
-  },
-  {
-    "id": "2026-12-23-hikaye-03",
-    "tarih": "2026-12-23",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "İki komşu yıllardır küstü. Kar yağdığı sabah biri, ötekinin kapısındaki karı sessizce kürekledi. Öteki camdan gördü ve utandı. Akşam elinde sıcak çorbayla kapıyı çaldı. Hiç konuşmadan sarıldılar. Kırgınlığı bitiren, uzun cümleler değil, küçük bir iyilikti.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-24-hikaye-04",
-    "tarih": "2026-12-24",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Çiftçi her sabah tarlaya giderken yolda bir taşı kenara atardı. Biri sordu: Bu yol senin tarlana gidiyor, kimin için uğraşıyorsun? Çiftçi dedi ki: Bir gün çocuklar ya da yolcular bu yoldan geçecek. Ben göremesem de, bir ayağı takılmasın isterim. Hayır, görmesen de büyür.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-25-hikaye-05",
-    "tarih": "2026-12-25",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Küçük Elif, annesinin namaz kıldığını her gün izlerdi. Bir gün seccadeyi kendi odasına sürükledi. Anne sordu: Ne yapıyorsun? Elif dedi: Sen yoruldun diye bana da bir yer lazım. Anne ağladı. Çocuğa en çok anlatılan söz değil, gösterilen örnek öğretiyormuş.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-21-ayet-rad28",
-    "tarih": "2026-12-25",
-    "tur": "ayet",
-    "kaynak": "Ra'd 13/28 (Diyanet meali)",
-    "metin": "Onlar, inananlar ve kalpleri Allah'ı anmakla huzura kavuşanlardır. Biliniz ki, kalpler ancak Allah'ı anmakla huzur bulur.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2026-12-26-hikaye-06",
-    "tarih": "2026-12-26",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir tüccar, kervanla çölü geçerken suyu bitti. Yanındaki köylü son matarasını ona uzattı. Tüccar sordu: Kendin içmeyecek misin? Köylü dedi: Ben bu yolu bilirim, kuyuya yarın varırım. Tüccar yıllar sonra o köye bir kuyu ve çeşme yaptırdı. İyilik, geri dönmek için yol bulur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-27-hikaye-07",
-    "tarih": "2026-12-27",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Öğretmen, sınıfa bir bardak su getirdi ve sordu: Sizce ağırlığı ne kadar? Kimi yüz gram dedi, kimi iki yüz. Öğretmen dedi: Önemli olan ne kadar tuttuğunuz. Bir dakika tutarsanız kolay, bir saat tutarsanız kol ağrır. Dertler de böyle. Tutmayı bırakıp Allah'a bırakmayı öğrenin.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-28-hikaye-08",
-    "tarih": "2026-12-28",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Berber Hasan Usta, parası olmayan yaşlılara tıraşı ücretsiz yapardı ama hiç söylemezdi. Müşteri parayı uzattığında, hesap tamam, derdi. Vefat edince cenazesine mahallenin yarısı geldi. Kimse onun ne kadar zengin olduğunu bilmiyordu ama herkes ne kadar cömert olduğunu biliyordu.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-29-hikaye-09",
-    "tarih": "2026-12-29",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Genç adam iş bulamıyor, her gün umudunu biraz daha kaybediyordu. Dedesi ona bir tohum verdi: Bunu ek, ama her gün sula. Aylar sonra filiz çıktı. Dede güldü: Gördün mü? Sen toprağa güvendin, görmeden bekledin. Rabbine güvenmek de böyle. Yeter ki bekle ve çalış.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-29-hadis-kolaylik",
-    "tarih": "2026-12-29",
-    "tur": "hadis",
-    "kaynak": "Buhârî, İlim 11; Müslim, Cihâd 6",
-    "metin": "Kolaylaştırınız, zorlaştırmayınız. Müjdeleyiniz, ürkütmeyiniz.",
-    "dogrulandi": false,
-    "not": "Referans teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
-  },
-  {
-    "id": "2026-12-30-hikaye-10",
-    "tarih": "2026-12-30",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir kadın, kayıp cüzdanı sahibine ulaştırmak için üç gün şehri dolaştı. İçinde çok para vardı, kendisi ise zor geçiniyordu. Sahibi bulununca şaşırdı: Hiç mi düşünmedin? Kadın dedi: Düşündüm, ama emanet, taşıyana ağır gelir. Hafifleyince uyudum. Dürüstlük, huzurun anahtarıdır.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-31-hikaye-11",
-    "tarih": "2026-12-31",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir baba, oğluna sordu: Sabrın tadı nedir? Oğul bilemedi. Baba ona acı bir ilaç içirdi, sonra iyileşince hediye verdi. Dedi ki: Sabır, başta acıdır ama sonunda şifadır. Bugün yaşadığın zorluk, yarın şükredeceğin bir nimetin başlangıcı olabilir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-31-ayet-asr103",
-    "tarih": "2026-12-31",
-    "tur": "ayet",
-    "kaynak": "Asr 103/1-3 (Diyanet meali - metin teyit bekliyor)",
-    "metin": "",
-    "dogrulandi": false,
-    "not": "Diyanet meal metni arama sonuçlarında görülemedi."
-  },
-  {
-    "id": "2027-01-01-hikaye-12",
-    "tarih": "2027-01-01",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Mahallenin fırıncısı her sabah ekmeklerin bir kısmını askıya asardı, ihtiyacı olan alsın diye. Bir gün çocuk geldi, utanarak aldı. Fırıncı görmezden geldi. Yıllar sonra o çocuk büyüdü, kendi dükkânının kapısına bir askı astı. Bir iyilik, zincir olur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-27-ayet-bakara153",
-    "tarih": "2027-01-01",
-    "tur": "ayet",
-    "kaynak": "Bakara 2/153 (Diyanet meali)",
-    "metin": "Ey iman edenler! Sabrederek ve namaz kılarak Allah'tan yardım dileyin. Şüphe yok ki, Allah sabredenlerle beraberdir.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2027-01-02-hikaye-13",
-    "tarih": "2027-01-02",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Gençlerden biri her işine geç kalıyordu. Ustası ona saat hediye etti: Zamanı tutamazsın ama değerini bilebilirsin. Genç anladı: Vakit, bir daha geri gelmeyen emanet. O günden sonra namazını, işini, ailesini vaktinde yaptı. Hayatı yavaş yavaş düzene girdi.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-03-hikaye-14",
-    "tarih": "2027-01-03",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Köyün muhtarı, haksız yere suçlanan bir komşusunu savundu. Herkes ona kızdı. Muhtar dedi: Bugün susarsam yarın sıra bana gelir. Birkaç gün sonra gerçek ortaya çıktı. Köylüler özür diledi. Hakkı söylemek bazen zordur ama her zaman şereftir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-04-hikaye-15",
-    "tarih": "2027-01-04",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Küçük çocuk, annesinin eline bakıp sordu: Anne, ellerin neden böyle nasır? Anne dedi: Seni büyütürken oldu yavrum. Çocuk elini öptü. O günden sonra annesine bir kez bile ters konuşmadı. Anne duası, hiçbir şeyle satın alınamayan bir kalkandır.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-04-kandil-mirac",
-    "tarih": "2027-01-04",
-    "tur": "kandil",
-    "kaynak": "Genel kandil mesajı (özgün metin)",
-    "metin": "Miraç Kandili'niz mübarek olsun. Bu gece kalbimizi yeniden namaza, duaya ve iyiliğe çevirelim. Bir kardeşimizi arayalım, birine hayır dua edelim. Allah dualarımızı kabul etsin.",
-    "dogrulandi": true,
-    "not": "Hadis/ayet iddiası içermez."
-  },
-  {
-    "id": "2027-01-05-hikaye-16",
-    "tarih": "2027-01-05",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir adam, her gün pişman olduğu günahları için Allah'ın affetmeyeceğini düşünüyordu. Yaşlı bir imam ona dedi: Kapı hiç kapanmadı, sen kapıya hiç gelmedin. Adam o gece abdest aldı, ilk kez içten dua etti. Sabah hafiflemişti. Tövbe, geç kalmamış olanların yoludur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-06-hikaye-17",
-    "tarih": "2027-01-06",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir öğrenci, hocasına sordu: Bunca ilim, neden kibirlendirmiyor sizi? Hoca dedi: Dolu başak eğilir. Ben ne kadar öğrendiysem, o kadar bilmediğimi gördüm. Öğrenci o gün ilim ile tevazunun kardeş olduğunu anladı.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-07-hikaye-18",
-    "tarih": "2027-01-07",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Yetim bir kız, bayram sabahı mahallede kapı kapı dolaşıp gülümsedi. Kimse ona bir şey vermedi ama komşu teyze elini tuttu: Bu bayram bizimle olursun. O gün kızın yüzünden gülümseme hiç silinmedi. Bazen en büyük hediye, yanında biri olduğunu hissettirmektir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-07-ayet-zumer53",
-    "tarih": "2027-01-07",
-    "tur": "ayet",
-    "kaynak": "Zümer 39/53 (Diyanet meali - metin teyit bekliyor)",
-    "metin": "",
-    "dogrulandi": false,
-    "not": "Diyanet'in güncel meal metni kaynaktan teyit edilemedi; farklı mealler birbirinden ayrışıyor."
-  },
-  {
-    "id": "2027-01-08-hikaye-19",
-    "tarih": "2027-01-08",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir kervancı, hırsızların kendisini soymasından korkuyordu. Yaşlı bir derviş dedi: Sen tedbirini al, sonra Allah'a tevekkül et. Kervancı kapıyı kilitledi, deveyi bağladı, sonra rahat uyudu. Tevekkül, tedbirsizlik değil; tedbirin ardından gelen huzurdur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-24-ayet-insirah5",
-    "tarih": "2027-01-08",
-    "tur": "ayet",
-    "kaynak": "İnşirah 94/5-6 (Diyanet meali)",
-    "metin": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2027-01-09-hikaye-20",
-    "tarih": "2027-01-09",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir işçi, patronundan fazla para almak yerine mesaiyi eksiksiz yaptı. Patron sordu: Neden bu kadar titizsin? İşçi dedi: Ben burada Allah'ın huzurunda da çalışıyorum. Patron düşündü ve ona ortaklık teklif etti. Helal kazanç, hem rızık hem güvendir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-10-hikaye-21",
-    "tarih": "2027-01-10",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Yaşlı bir kadın, camiye her gün yürüyerek gelirdi. Bir genç sordu: Neden araba kullanmıyorsun? Kadın dedi: Adımlarım da sevaba yazılır, ben onları saymayı severim. Genç o gün sessizce saydı: Her adım bir niyet, her niyet bir yol. Güzel ahlak, küçük şeylerde saklıdır.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-11-hikaye-22",
-    "tarih": "2027-01-11",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Küçük bir çocuk, sokakta bulduğu kediyi eve getirdi. Babası kızacak sandı ama gülümsedi: Merhamet eden, merhamet görür. Kediye süt verdiler. Kedi ertesi gün gitti ama çocuk bir şey öğrenmişti: Bir canlıyı doyurmak, kalbi de doyurur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-12-hikaye-23",
-    "tarih": "2027-01-12",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir adam, hasta komşusunu ziyarete gitti. Eli boştu, utandı. Komşu dedi: Gelmen yetti, ben sana bir şey borçlu değilim ama sen bana vakit borçlandın. Ziyaret, ilaçtan önce gelir. Bir hâl hatır sormanın değeri, hiçbir hediyeyle ölçülmez.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-13-hikaye-24",
-    "tarih": "2027-01-13",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir öğretmen, sınıftaki en sessiz öğrenciye her gün bir cümle söyledi: Sen çok değerlisin. Yıllar geçti. O öğrenci büyüyüp öğretmen oldu. Birine güzel söz söylemek, kendi geleceğini de aydınlatmak demektir. Güzel söz, sadaka gibidir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-14-hikaye-25",
-    "tarih": "2027-01-14",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Genç bir anne, çocuğu hasta olunca ilk kez şükrü hatırladı: Sağlık, ne büyük bir nimetmiş. İyileşince her sabah çocuğunun nefesini dinleyip hamd etti. Nimetin kıymeti, çoğu zaman kaybetmeden önce hatırlanmıyor. Şükretmek, elindekini görmektir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-15-hikaye-26",
-    "tarih": "2027-01-15",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "İki arkadaş yolda yürürken biri diğerinin hatasını yüzüne söyledi, sonra sarıldı. Dedi ki: Seni kırmak için değil, düzelmen için söyledim. Öteki önce kızdı, sonra teşekkür etti. Samimi nasihat, dostluğun en değerli hediyesidir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2026-12-30-ayet-talak3",
-    "tarih": "2027-01-15",
-    "tur": "ayet",
-    "kaynak": "Talâk 65/3 (Diyanet meali)",
-    "metin": "Onu beklemediği yerden rızıklandırır. Kim Allah'a tevekkül ederse, O kendisine yeter. Şüphesiz Allah, emrini yerine getirendir. Allah, her şeye bir ölçü koymuştur.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2027-01-16-hikaye-27",
-    "tarih": "2027-01-16",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir adam, ibadetine şüpheyle bakıyordu: Ya kabul olmuyorsa? Yaşlı bir hoca dedi: Sen kapıyı çalmaya devam et. Kabul etmek senin işin değil. Adam o gün anladı: Bizden gayret, Allah'tan kabul. Umutla devam etmek, kendi başına bir ibadettir.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-17-hikaye-28",
-    "tarih": "2027-01-17",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Köy kahvesinde herkes birbirini çekiştirirken yaşlı bir amca ayağa kalktı: Burada olmayanın arkasından konuşmayalım, ben onun yerine konuşmak istemem. Kahve bir an sustu, sonra başka bir şeyden bahsettiler. Dilini tutan, kalbini de korur.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-18-hikaye-29",
-    "tarih": "2027-01-18",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir adam, ömür boyu biriktirdiği malı kimseyle paylaşmadı. Vefat edince evinden çıkan tek şey bir bohça oldu. Oğlu dedi: Baba, yanına hiçbir şey alamamış. Ama komşusunu doyuran yaşlı adamın cenazesi kalabalıktı. Giden, sadece yaptığıyla gider.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  },
-  {
-    "id": "2027-01-19-hikaye-30",
-    "tarih": "2027-01-19",
-    "tur": "hikaye",
-    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
-    "metin": "Bir genç, hayatında her şeyin ters gittiğini düşünüyordu. Dedesi onu pencereye götürdü: Bak, ağaç rüzgârda eğiliyor ama kırılmıyor. Genç dedi ki: Neden? Dede: Çünkü kökü sağlam. Sen de kökünü, yani imanını ve dualarını sağlam tut. Fırtına geçer, sen ayakta kalırsın.",
-    "dogrulandi": true,
-    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
-  }
+ {
+  "id": "2026-12-20-hikaye-00",
+  "tarih": "2026-12-20",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir adam, yolda yürürken elinde ekmek taşıyan küçük bir çocuk gördü. Çocuk, ekmeği kapının önündeki aç köpeğe uzattı. Adam sordu: Kendin yemeyecek misin? Çocuk gülümsedi: Annem, doyuran doyar, dedi. Adam o akşam eve dönerken cebindeki parayı sokaktaki ihtiyaç sahibine verdi ve kalbinin hafiflediğini hissetti.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir adam, yolda yürürken elinde ekmek taşıyan küçük bir çocuk gördü.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "w"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "ekmek"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Çocuk, ekmeği kapının önündeki aç köpeğe uzattı.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "ekmek"
+     },
+     {
+      "k": "kopek",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Adam sordu: Kendin yemeyecek misin?",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Çocuk gülümsedi: Annem, doyuran doyar, dedi.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "night",
+    "metin": "Adam o akşam eve dönerken cebindeki parayı sokaktaki ihtiyaç sahibine verdi ve kalbinin hafiflediğini hissetti.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "p"
+     }
+    ],
+    "fx": [
+     "dua",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-hikaye-01",
+  "tarih": "2026-12-21",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Yaşlı bir bakkal, her akşam veresiye defterinden birkaç sayfa yırtıp sobaya atardı. Oğlu sordu: Baba, alacaklarımız boşa gitmiyor mu? Bakkal gülümsedi: Evladım, fakirin borcunu defterde tutmam. Ben onu Allah'a havale ederim. Yıllar sonra o mahallede en bereketli dükkân hep onunki oldu.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "dukkan",
+    "zaman": "night",
+    "metin": "Yaşlı bir bakkal, her akşam veresiye defterinden birkaç sayfa yırtıp sobaya atardı.",
+    "karakterler": [
+     {
+      "k": "bakkal",
+      "y": "n",
+      "poz": "h",
+      "nesne": "para"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "dukkan",
+    "zaman": "day",
+    "metin": "Oğlu sordu: Baba, alacaklarımız boşa gitmiyor mu?",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "bakkal",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "dukkan",
+    "zaman": "day",
+    "metin": "Bakkal gülümsedi: Evladım, fakirin borcunu defterde tutmam.",
+    "karakterler": [
+     {
+      "k": "bakkal",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "cocuk",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "dukkan",
+    "zaman": "day",
+    "metin": "Ben onu Allah'a havale ederim.",
+    "karakterler": [
+     {
+      "k": "bakkal",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "isik",
+     "dua"
+    ]
+   },
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Yıllar sonra o mahallede en bereketli dükkân hep onunki oldu.",
+    "karakterler": [
+     {
+      "k": "bakkal",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-hikaye-02",
+  "tarih": "2026-12-22",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Genç bir doktor, nöbette yorgunluktan ağlayacak hale geldi. Yaşlı hemşire omzuna dokundu: Hatırla, bugün birinin duasını aldın mı? Doktor düşündü. Sabah, ameliyat ettiği çocuğun annesi ona sarılıp teşekkür etmişti. O gün anladı: Yorgunluk geçer, edilen dua kalır.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "hastane",
+    "zaman": "night",
+    "metin": "Genç bir doktor, nöbette yorgunluktan ağlayacak hale geldi.",
+    "karakterler": [
+     {
+      "k": "doktor",
+      "y": "w",
+      "poz": "f"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "hastane",
+    "zaman": "day",
+    "metin": "Yaşlı hemşire omzuna dokundu: Hatırla, bugün birinin duasını aldın mı?",
+    "karakterler": [
+     {
+      "k": "hemsire",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "doktor",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "dua"
+    ]
+   },
+   {
+    "bg": "hastane",
+    "zaman": "day",
+    "metin": "Doktor düşündü.",
+    "karakterler": [
+     {
+      "k": "doktor",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "hastane",
+    "zaman": "day",
+    "metin": "Sabah, ameliyat ettiği çocuğun annesi ona sarılıp teşekkür etmişti.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "doktor",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "hastane",
+    "zaman": "day",
+    "metin": "O gün anladı: Yorgunluk geçer, edilen dua kalır.",
+    "karakterler": [
+     {
+      "k": "doktor",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "hemsire",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-hadis-niyet",
+  "tarih": "2026-12-22",
+  "tur": "hadis",
+  "kaynak": "Buhârî, Bed'ü'l-vahy 1; Müslim, İmâre 155",
+  "metin": "Yapılan işler niyetlere göre değerlenir. Herkes yaptığı işin karşılığını niyetine göre alır.",
+  "dogrulandi": false,
+  "not": "Kitap/bab referansı teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
+ },
+ {
+  "id": "2026-12-23-hikaye-03",
+  "tarih": "2026-12-23",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "İki komşu yıllardır küstü. Kar yağdığı sabah biri, ötekinin kapısındaki karı sessizce kürekledi. Öteki camdan gördü ve utandı. Akşam elinde sıcak çorbayla kapıyı çaldı. Hiç konuşmadan sarıldılar. Kırgınlığı bitiren, uzun cümleler değil, küçük bir iyilikti.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "İki komşu yıllardır küstü.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "a",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "a",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "kar",
+    "zaman": "day",
+    "metin": "Kar yağdığı sabah biri, ötekinin kapısındaki karı sessizce kürekledi.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "w",
+      "nesne": "supurge"
+     }
+    ],
+    "fx": [
+     "kar"
+    ]
+   },
+   {
+    "bg": "kar",
+    "zaman": "day",
+    "metin": "Öteki camdan gördü ve utandı.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "k",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "unlem"
+    ]
+   },
+   {
+    "bg": "kar",
+    "zaman": "dusk",
+    "metin": "Akşam elinde sıcak çorbayla kapıyı çaldı.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "h",
+      "nesne": "corba"
+     }
+    ],
+    "fx": [
+     "kar"
+    ]
+   },
+   {
+    "bg": "kar",
+    "zaman": "dusk",
+    "metin": "Hiç konuşmadan sarıldılar.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "kar",
+    "zaman": "dusk",
+    "metin": "Kırgınlığı bitiren, uzun cümleler değil, küçük bir iyilikti.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-hikaye-04",
+  "tarih": "2026-12-24",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Çiftçi her sabah tarlaya giderken yolda bir taşı kenara atardı. Biri sordu: Bu yol senin tarlana gidiyor, kimin için uğraşıyorsun? Çiftçi dedi ki: Bir gün çocuklar ya da yolcular bu yoldan geçecek. Ben göremesem de, bir ayağı takılmasın isterim. Hayır, görmesen de büyür.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "tarla",
+    "zaman": "day",
+    "metin": "Çiftçi her sabah tarlaya giderken yolda bir taşı kenara atardı.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "n",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "tarla",
+    "zaman": "day",
+    "metin": "Biri sordu: Bu yol senin tarlana gidiyor, kimin için uğraşıyorsun?",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "p"
+     },
+     {
+      "k": "ciftci",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "tarla",
+    "zaman": "dusk",
+    "metin": "Çiftçi dedi ki: Bir gün çocuklar ya da yolcular bu yoldan geçecek.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "p"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "tarla",
+    "zaman": "dusk",
+    "metin": "Ben göremesem de, bir ayağı takılmasın isterim.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "tarla",
+    "zaman": "dusk",
+    "metin": "Hayır, görmesen de büyür.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "dua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-hikaye-05",
+  "tarih": "2026-12-25",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Küçük Elif, annesinin namaz kıldığını her gün izlerdi. Bir gün seccadeyi kendi odasına sürükledi. Anne sordu: Ne yapıyorsun? Elif dedi: Sen yoruldun diye bana da bir yer lazım. Anne ağladı. Çocuğa en çok anlatılan söz değil, gösterilen örnek öğretiyormuş.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Küçük Elif, annesinin namaz kıldığını her gün izlerdi.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "anne",
+      "y": "n",
+      "poz": "i",
+      "nesne": "seccade"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Bir gün seccadeyi kendi odasına sürükledi.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "w",
+      "nesne": "seccade"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Anne sordu: Ne yapıyorsun?",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "kiz",
+      "y": "n",
+      "poz": "i",
+      "nesne": "seccade"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Elif dedi: Sen yoruldun diye bana da bir yer lazım.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "anne",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Anne ağladı.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "gozyasi",
+     "kalp"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Çocuğa en çok anlatılan söz değil, gösterilen örnek öğretiyormuş.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "dua",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-ayet-rad28",
+  "tarih": "2026-12-25",
+  "tur": "ayet",
+  "kaynak": "Ra'd 13/28 (Diyanet meali)",
+  "metin": "Onlar, inananlar ve kalpleri Allah'ı anmakla huzura kavuşanlardır. Biliniz ki, kalpler ancak Allah'ı anmakla huzur bulur.",
+  "dogrulandi": true
+ },
+ {
+  "id": "2026-12-26-hikaye-06",
+  "tarih": "2026-12-26",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir tüccar, kervanla çölü geçerken suyu bitti. Yanındaki köylü son matarasını ona uzattı. Tüccar sordu: Kendin içmeyecek misin? Köylü dedi: Ben bu yolu bilirim, kuyuya yarın varırım. Tüccar yıllar sonra o köye bir kuyu ve çeşme yaptırdı. İyilik, geri dönmek için yol bulur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "col",
+    "zaman": "day",
+    "metin": "Bir tüccar, kervanla çölü geçerken suyu bitti.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "w",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "col",
+    "zaman": "day",
+    "metin": "Yanındaki köylü son matarasını ona uzattı.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "kopek",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "col",
+    "zaman": "day",
+    "metin": "Tüccar sordu: Kendin içmeyecek misin?",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "h",
+      "nesne": "bardak"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "col",
+    "zaman": "dusk",
+    "metin": "Köylü dedi: Ben bu yolu bilirim, kuyuya yarın varırım.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "tuccar",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Tüccar yıllar sonra o köye bir kuyu ve çeşme yaptırdı.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "İyilik, geri dönmek için yol bulur.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-hikaye-07",
+  "tarih": "2026-12-27",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Öğretmen, sınıfa bir bardak su getirdi ve sordu: Sizce ağırlığı ne kadar? Kimi yüz gram dedi, kimi iki yüz. Öğretmen dedi: Önemli olan ne kadar tuttuğunuz. Bir dakika tutarsanız kolay, bir saat tutarsanız kol ağrır. Dertler de böyle. Tutmayı bırakıp Allah'a bırakmayı öğrenin.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Öğretmen, sınıfa bir bardak su getirdi ve sordu: Sizce ağırlığı ne kadar?",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "h",
+      "nesne": "bardak"
+     },
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Kimi yüz gram dedi, kimi iki yüz.",
+    "karakterler": [
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "ogrenci",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Öğretmen dedi: Önemli olan ne kadar tuttuğunuz.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "p",
+      "nesne": "bardak"
+     },
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Bir dakika tutarsanız kolay, bir saat tutarsanız kol ağrır.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "n",
+      "poz": "h",
+      "nesne": "bardak"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Dertler de böyle.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "n",
+      "poz": "s"
+     },
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Tutmayı bırakıp Allah'a bırakmayı öğrenin.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "ogrenci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "dua",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-hikaye-08",
+  "tarih": "2026-12-28",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Berber Hasan Usta, parası olmayan yaşlılara tıraşı ücretsiz yapardı ama hiç söylemezdi. Müşteri parayı uzattığında, hesap tamam, derdi. Vefat edince cenazesine mahallenin yarısı geldi. Kimse onun ne kadar zengin olduğunu bilmiyordu ama herkes ne kadar cömert olduğunu biliyordu.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Berber Hasan Usta, parası olmayan yaşlılara tıraşı ücretsiz yapardı ama hiç söylemezdi.",
+    "karakterler": [
+     {
+      "k": "berber",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Müşteri parayı uzattığında, hesap tamam, derdi.",
+    "karakterler": [
+     {
+      "k": "berber",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Vefat edince cenazesine mahallenin yarısı geldi.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Kimse onun ne kadar zengin olduğunu bilmiyordu ama herkes ne kadar cömert olduğunu biliyordu.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "berber",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "dua",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-hikaye-09",
+  "tarih": "2026-12-29",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Genç adam iş bulamıyor, her gün umudunu biraz daha kaybediyordu. Dedesi ona bir tohum verdi: Bunu ek, ama her gün sula. Aylar sonra filiz çıktı. Dede güldü: Gördün mü? Sen toprağa güvendin, görmeden bekledin. Rabbine güvenmek de böyle. Yeter ki bekle ve çalış.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Genç adam iş bulamıyor, her gün umudunu biraz daha kaybediyordu.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Dedesi ona bir tohum verdi: Bunu ek, ama her gün sula.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "h",
+      "nesne": "tohum"
+     },
+     {
+      "k": "genc",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Aylar sonra filiz çıktı.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "h",
+      "nesne": "fidan"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Dede güldü: Gördün mü?",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "l",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Sen toprağa güvendin, görmeden bekledin.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Rabbine güvenmek de böyle.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "isik",
+     "dua"
+    ]
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Yeter ki bekle ve çalış.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-hadis-kolaylik",
+  "tarih": "2026-12-29",
+  "tur": "hadis",
+  "kaynak": "Buhârî, İlim 11; Müslim, Cihâd 6",
+  "metin": "Kolaylaştırınız, zorlaştırmayınız. Müjdeleyiniz, ürkütmeyiniz.",
+  "dogrulandi": false,
+  "not": "Referans teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
+ },
+ {
+  "id": "2026-12-30-hikaye-10",
+  "tarih": "2026-12-30",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir kadın, kayıp cüzdanı sahibine ulaştırmak için üç gün şehri dolaştı. İçinde çok para vardı, kendisi ise zor geçiniyordu. Sahibi bulununca şaşırdı: Hiç mi düşünmedin? Kadın dedi: Düşündüm, ama emanet, taşıyana ağır gelir. Hafifleyince uyudum. Dürüstlük, huzurun anahtarıdır.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Bir kadın, kayıp cüzdanı sahibine ulaştırmak için üç gün şehri dolaştı.",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "n",
+      "poz": "w",
+      "nesne": "cuzdan"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "İçinde çok para vardı, kendisi ise zor geçiniyordu.",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "w",
+      "poz": "h",
+      "nesne": "cuzdan"
+     }
+    ],
+    "fx": [
+     "para"
+    ]
+   },
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Sahibi bulununca şaşırdı: Hiç mi düşünmedin?",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "n",
+      "poz": "h",
+      "nesne": "cuzdan"
+     },
+     {
+      "k": "adam",
+      "y": "k",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Kadın dedi: Düşündüm, ama emanet, taşıyana ağır gelir.",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "night",
+    "metin": "Hafifleyince uyudum.",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "dua"
+    ]
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Dürüstlük, huzurun anahtarıdır.",
+    "karakterler": [
+     {
+      "k": "kadin",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-hikaye-11",
+  "tarih": "2026-12-31",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir baba, oğluna sordu: Sabrın tadı nedir? Oğul bilemedi. Baba ona acı bir ilaç içirdi, sonra iyileşince hediye verdi. Dedi ki: Sabır, başta acıdır ama sonunda şifadır. Bugün yaşadığın zorluk, yarın şükredeceğin bir nimetin başlangıcı olabilir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Bir baba, oğluna sordu: Sabrın tadı nedir?",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "cocuk",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Oğul bilemedi.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Baba ona acı bir ilaç içirdi, sonra iyileşince hediye verdi.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "h",
+      "nesne": "bardak"
+     },
+     {
+      "k": "cocuk",
+      "y": "w",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Dedi ki: Sabır, başta acıdır ama sonunda şifadır.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "kitap"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Bugün yaşadığın zorluk, yarın şükredeceğin bir nimetin başlangıcı olabilir.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "isik",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-ayet-asr103",
+  "tarih": "2026-12-31",
+  "tur": "ayet",
+  "kaynak": "Asr 103/1-3 (Diyanet meali - metin teyit bekliyor)",
+  "metin": "",
+  "dogrulandi": false,
+  "not": "Diyanet meal metni arama sonuçlarında görülemedi."
+ },
+ {
+  "id": "2027-01-01-hikaye-12",
+  "tarih": "2027-01-01",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Mahallenin fırıncısı her sabah ekmeklerin bir kısmını askıya asardı, ihtiyacı olan alsın diye. Bir gün çocuk geldi, utanarak aldı. Fırıncı görmezden geldi. Yıllar sonra o çocuk büyüdü, kendi dükkânının kapısına bir askı astı. Bir iyilik, zincir olur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Mahallenin fırıncısı her sabah ekmeklerin bir kısmını askıya asardı, ihtiyacı olan alsın diye.",
+    "karakterler": [
+     {
+      "k": "firinci",
+      "y": "h",
+      "poz": "h",
+      "nesne": "ekmek"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir gün çocuk geldi, utanarak aldı.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "w",
+      "poz": "i"
+     },
+     {
+      "k": "firinci",
+      "y": "n",
+      "poz": "i",
+      "nesne": "ekmek"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Fırıncı görmezden geldi.",
+    "karakterler": [
+     {
+      "k": "firinci",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "ekmek"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Yıllar sonra o çocuk büyüdü, kendi dükkânının kapısına bir askı astı.",
+    "karakterler": [
+     {
+      "k": "firinci",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "p",
+      "nesne": "ekmek"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Bir iyilik, zincir olur.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "firinci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-ayet-bakara153",
+  "tarih": "2027-01-01",
+  "tur": "ayet",
+  "kaynak": "Bakara 2/153 (Diyanet meali)",
+  "metin": "Ey iman edenler! Sabrederek ve namaz kılarak Allah'tan yardım dileyin. Şüphe yok ki, Allah sabredenlerle beraberdir.",
+  "dogrulandi": true
+ },
+ {
+  "id": "2027-01-02-hikaye-13",
+  "tarih": "2027-01-02",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Gençlerden biri her işine geç kalıyordu. Ustası ona saat hediye etti: Zamanı tutamazsın ama değerini bilebilirsin. Genç anladı: Vakit, bir daha geri gelmeyen emanet. O günden sonra namazını, işini, ailesini vaktinde yaptı. Hayatı yavaş yavaş düzene girdi.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Gençlerden biri her işine geç kalıyordu.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "w",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "dukkan",
+    "zaman": "day",
+    "metin": "Ustası ona saat hediye etti: Zamanı tutamazsın ama değerini bilebilirsin.",
+    "karakterler": [
+     {
+      "k": "ciftci",
+      "y": "h",
+      "poz": "h",
+      "nesne": "saat"
+     },
+     {
+      "k": "genc",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "dukkan",
+    "zaman": "day",
+    "metin": "Genç anladı: Vakit, bir daha geri gelmeyen emanet.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i",
+      "nesne": "saat"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "O günden sonra namazını, işini, ailesini vaktinde yaptı.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Hayatı yavaş yavaş düzene girdi.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-03-hikaye-14",
+  "tarih": "2027-01-03",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Köyün muhtarı, haksız yere suçlanan bir komşusunu savundu. Herkes ona kızdı. Muhtar dedi: Bugün susarsam yarın sıra bana gelir. Birkaç gün sonra gerçek ortaya çıktı. Köylüler özür diledi. Hakkı söylemek bazen zordur ama her zaman şereftir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Köyün muhtarı, haksız yere suçlanan bir komşusunu savundu.",
+    "karakterler": [
+     {
+      "k": "muhtar",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Herkes ona kızdı.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "a",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "a",
+      "poz": "i"
+     },
+     {
+      "k": "muhtar",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "unlem"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Muhtar dedi: Bugün susarsam yarın sıra bana gelir.",
+    "karakterler": [
+     {
+      "k": "muhtar",
+      "y": "n",
+      "poz": "p"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Birkaç gün sonra gerçek ortaya çıktı.",
+    "karakterler": [
+     {
+      "k": "muhtar",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Köylüler özür diledi.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Hakkı söylemek bazen zordur ama her zaman şereftir.",
+    "karakterler": [
+     {
+      "k": "muhtar",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-04-hikaye-15",
+  "tarih": "2027-01-04",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Küçük çocuk, annesinin eline bakıp sordu: Anne, ellerin neden böyle nasır? Anne dedi: Seni büyütürken oldu yavrum. Çocuk elini öptü. O günden sonra annesine bir kez bile ters konuşmadı. Anne duası, hiçbir şeyle satın alınamayan bir kalkandır.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Küçük çocuk, annesinin eline bakıp sordu: Anne, ellerin neden böyle nasır?",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "anne",
+      "y": "n",
+      "poz": "h"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Anne dedi: Seni büyütürken oldu yavrum.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Çocuk elini öptü.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "O günden sonra annesine bir kez bile ters konuşmadı.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Anne duası, hiçbir şeyle satın alınamayan bir kalkandır.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "dua",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-04-kandil-mirac",
+  "tarih": "2027-01-04",
+  "tur": "kandil",
+  "kaynak": "Genel kandil mesajı (özgün metin)",
+  "metin": "Miraç Kandili'niz mübarek olsun. Bu gece kalbimizi yeniden namaza, duaya ve iyiliğe çevirelim. Bir kardeşimizi arayalım, birine hayır dua edelim. Allah dualarımızı kabul etsin.",
+  "dogrulandi": true,
+  "not": "Hadis/ayet iddiası içermez."
+ },
+ {
+  "id": "2027-01-05-hikaye-16",
+  "tarih": "2027-01-05",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir adam, her gün pişman olduğu günahları için Allah'ın affetmeyeceğini düşünüyordu. Yaşlı bir imam ona dedi: Kapı hiç kapanmadı, sen kapıya hiç gelmedin. Adam o gece abdest aldı, ilk kez içten dua etti. Sabah hafiflemişti. Tövbe, geç kalmamış olanların yoludur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "night",
+    "metin": "Bir adam, her gün pişman olduğu günahları için Allah'ın affetmeyeceğini düşünüyordu.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "s",
+      "poz": "f"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Yaşlı bir imam ona dedi: Kapı hiç kapanmadı, sen kapıya hiç gelmedin.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "adam",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "cami",
+    "zaman": "night",
+    "metin": "Adam o gece abdest aldı, ilk kez içten dua etti.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "dua"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Sabah hafiflemişti.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "isik"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Tövbe, geç kalmamış olanların yoludur.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "dua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-06-hikaye-17",
+  "tarih": "2027-01-06",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir öğrenci, hocasına sordu: Bunca ilim, neden kibirlendirmiyor sizi? Hoca dedi: Dolu başak eğilir. Ben ne kadar öğrendiysem, o kadar bilmediğimi gördüm. Öğrenci o gün ilim ile tevazunun kardeş olduğunu anladı.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Bir öğrenci, hocasına sordu: Bunca ilim, neden kibirlendirmiyor sizi?",
+    "karakterler": [
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "hoca",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Hoca dedi: Dolu başak eğilir.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "p"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Ben ne kadar öğrendiysem, o kadar bilmediğimi gördüm.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "ogrenci",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Öğrenci o gün ilim ile tevazunun kardeş olduğunu anladı.",
+    "karakterler": [
+     {
+      "k": "ogrenci",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-07-hikaye-18",
+  "tarih": "2027-01-07",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Yetim bir kız, bayram sabahı mahallede kapı kapı dolaşıp gülümsedi. Kimse ona bir şey vermedi ama komşu teyze elini tuttu: Bu bayram bizimle olursun. O gün kızın yüzünden gülümseme hiç silinmedi. Bazen en büyük hediye, yanında biri olduğunu hissettirmektir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Yetim bir kız, bayram sabahı mahallede kapı kapı dolaşıp gülümsedi.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "s",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Kimse ona bir şey vermedi ama komşu teyze elini tuttu: Bu bayram bizimle olursun.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "O gün kızın yüzünden gülümseme hiç silinmedi.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Bazen en büyük hediye, yanında biri olduğunu hissettirmektir.",
+    "karakterler": [
+     {
+      "k": "kiz",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-07-ayet-zumer53",
+  "tarih": "2027-01-07",
+  "tur": "ayet",
+  "kaynak": "Zümer 39/53 (Diyanet meali - metin teyit bekliyor)",
+  "metin": "",
+  "dogrulandi": false,
+  "not": "Diyanet'in güncel meal metni kaynaktan teyit edilemedi; farklı mealler birbirinden ayrışıyor."
+ },
+ {
+  "id": "2027-01-08-hikaye-19",
+  "tarih": "2027-01-08",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir kervancı, hırsızların kendisini soymasından korkuyordu. Yaşlı bir derviş dedi: Sen tedbirini al, sonra Allah'a tevekkül et. Kervancı kapıyı kilitledi, deveyi bağladı, sonra rahat uyudu. Tevekkül, tedbirsizlik değil; tedbirin ardından gelen huzurdur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "col",
+    "zaman": "day",
+    "metin": "Bir kervancı, hırsızların kendisini soymasından korkuyordu.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "w",
+      "poz": "w"
+     },
+     {
+      "k": "kopek",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "col",
+    "zaman": "day",
+    "metin": "Yaşlı bir derviş dedi: Sen tedbirini al, sonra Allah'a tevekkül et.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "tuccar",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "col",
+    "zaman": "dusk",
+    "metin": "Kervancı kapıyı kilitledi, deveyi bağladı, sonra rahat uyudu.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "col",
+    "zaman": "night",
+    "metin": "Tevekkül, tedbirsizlik değil; tedbirin ardından gelen huzurdur.",
+    "karakterler": [
+     {
+      "k": "tuccar",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "dua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-ayet-insirah5",
+  "tarih": "2027-01-08",
+  "tur": "ayet",
+  "kaynak": "İnşirah 94/5-6 (Diyanet meali)",
+  "metin": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
+  "dogrulandi": true
+ },
+ {
+  "id": "2027-01-09-hikaye-20",
+  "tarih": "2027-01-09",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir işçi, patronundan fazla para almak yerine mesaiyi eksiksiz yaptı. Patron sordu: Neden bu kadar titizsin? İşçi dedi: Ben burada Allah'ın huzurunda da çalışıyorum. Patron düşündü ve ona ortaklık teklif etti. Helal kazanç, hem rızık hem güvendir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir işçi, patronundan fazla para almak yerine mesaiyi eksiksiz yaptı.",
+    "karakterler": [
+     {
+      "k": "isci",
+      "y": "n",
+      "poz": "w"
+     },
+     {
+      "k": "patron",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Patron sordu: Neden bu kadar titizsin?",
+    "karakterler": [
+     {
+      "k": "patron",
+      "y": "t",
+      "poz": "p"
+     },
+     {
+      "k": "isci",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "İşçi dedi: Ben burada Allah'ın huzurunda da çalışıyorum.",
+    "karakterler": [
+     {
+      "k": "isci",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "patron",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Patron düşündü ve ona ortaklık teklif etti.",
+    "karakterler": [
+     {
+      "k": "patron",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "isci",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir",
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Helal kazanç, hem rızık hem güvendir.",
+    "karakterler": [
+     {
+      "k": "patron",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "isci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "para",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-10-hikaye-21",
+  "tarih": "2027-01-10",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Yaşlı bir kadın, camiye her gün yürüyerek gelirdi. Bir genç sordu: Neden araba kullanmıyorsun? Kadın dedi: Adımlarım da sevaba yazılır, ben onları saymayı severim. Genç o gün sessizce saydı: Her adım bir niyet, her niyet bir yol. Güzel ahlak, küçük şeylerde saklıdır.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Yaşlı bir kadın, camiye her gün yürüyerek gelirdi.",
+    "karakterler": [
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir genç sordu: Neden araba kullanmıyorsun?",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "nine",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Kadın dedi: Adımlarım da sevaba yazılır, ben onları saymayı severim.",
+    "karakterler": [
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Genç o gün sessizce saydı: Her adım bir niyet, her niyet bir yol.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Güzel ahlak, küçük şeylerde saklıdır.",
+    "karakterler": [
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "dua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-11-hikaye-22",
+  "tarih": "2027-01-11",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Küçük bir çocuk, sokakta bulduğu kediyi eve getirdi. Babası kızacak sandı ama gülümsedi: Merhamet eden, merhamet görür. Kediye süt verdiler. Kedi ertesi gün gitti ama çocuk bir şey öğrenmişti: Bir canlıyı doyurmak, kalbi de doyurur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sehir",
+    "zaman": "day",
+    "metin": "Küçük bir çocuk, sokakta bulduğu kediyi eve getirdi.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "kedi"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Babası kızacak sandı ama gülümsedi: Merhamet eden, merhamet görür.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "h",
+      "nesne": "kedi"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "dusk",
+    "metin": "Kediye süt verdiler.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "h",
+      "nesne": "bardak"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "kedi",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Kedi ertesi gün gitti ama çocuk bir şey öğrenmişti: Bir canlıyı doyurmak, kalbi de doyurur.",
+    "karakterler": [
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-12-hikaye-23",
+  "tarih": "2027-01-12",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir adam, hasta komşusunu ziyarete gitti. Eli boştu, utandı. Komşu dedi: Gelmen yetti, ben sana bir şey borçlu değilim ama sen bana vakit borçlandın. Ziyaret, ilaçtan önce gelir. Bir hâl hatır sormanın değeri, hiçbir hediyeyle ölçülmez.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir adam, hasta komşusunu ziyarete gitti.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Eli boştu, utandı.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "w",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Komşu dedi: Gelmen yetti, ben sana bir şey borçlu değilim ama sen bana vakit borçlandın.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "adam",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Ziyaret, ilaçtan önce gelir.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Bir hâl hatır sormanın değeri, hiçbir hediyeyle ölçülmez.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-13-hikaye-24",
+  "tarih": "2027-01-13",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir öğretmen, sınıftaki en sessiz öğrenciye her gün bir cümle söyledi: Sen çok değerlisin. Yıllar geçti. O öğrenci büyüyüp öğretmen oldu. Birine güzel söz söylemek, kendi geleceğini de aydınlatmak demektir. Güzel söz, sadaka gibidir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Bir öğretmen, sınıftaki en sessiz öğrenciye her gün bir cümle söyledi: Sen çok değerlisin.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "ogrenci",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "day",
+    "metin": "Yıllar geçti.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "ogrenci",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "dusk",
+    "metin": "O öğrenci büyüyüp öğretmen oldu.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "ogrenci",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sinif",
+    "zaman": "dusk",
+    "metin": "Birine güzel söz söylemek, kendi geleceğini de aydınlatmak demektir.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "h",
+      "nesne": "kitap"
+     },
+     {
+      "k": "ogrenci",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "sinif",
+    "zaman": "dusk",
+    "metin": "Güzel söz, sadaka gibidir.",
+    "karakterler": [
+     {
+      "k": "ogretmen",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "ogrenci",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-14-hikaye-25",
+  "tarih": "2027-01-14",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Genç bir anne, çocuğu hasta olunca ilk kez şükrü hatırladı: Sağlık, ne büyük bir nimetmiş. İyileşince her sabah çocuğunun nefesini dinleyip hamd etti. Nimetin kıymeti, çoğu zaman kaybetmeden önce hatırlanmıyor. Şükretmek, elindekini görmektir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "hastane",
+    "zaman": "night",
+    "metin": "Genç bir anne, çocuğu hasta olunca ilk kez şükrü hatırladı: Sağlık, ne büyük bir nimetmiş.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "w",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "hastane",
+    "zaman": "day",
+    "metin": "İyileşince her sabah çocuğunun nefesini dinleyip hamd etti.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Nimetin kıymeti, çoğu zaman kaybetmeden önce hatırlanmıyor.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Şükretmek, elindekini görmektir.",
+    "karakterler": [
+     {
+      "k": "anne",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "cocuk",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "dua",
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-15-hikaye-26",
+  "tarih": "2027-01-15",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "İki arkadaş yolda yürürken biri diğerinin hatasını yüzüne söyledi, sonra sarıldı. Dedi ki: Seni kırmak için değil, düzelmen için söyledim. Öteki önce kızdı, sonra teşekkür etti. Samimi nasihat, dostluğun en değerli hediyesidir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "İki arkadaş yolda yürürken biri diğerinin hatasını yüzüne söyledi, sonra sarıldı.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "w"
+     },
+     {
+      "k": "genc",
+      "y": "n",
+      "poz": "w"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Dedi ki: Seni kırmak için değil, düzelmen için söyledim.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Öteki önce kızdı, sonra teşekkür etti.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "a",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "unlem"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Samimi nasihat, dostluğun en değerli hediyesidir.",
+    "karakterler": [
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "kalp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-ayet-talak3",
+  "tarih": "2027-01-15",
+  "tur": "ayet",
+  "kaynak": "Talâk 65/3 (Diyanet meali)",
+  "metin": "Onu beklemediği yerden rızıklandırır. Kim Allah'a tevekkül ederse, O kendisine yeter. Şüphesiz Allah, emrini yerine getirendir. Allah, her şeye bir ölçü koymuştur.",
+  "dogrulandi": true
+ },
+ {
+  "id": "2027-01-16-hikaye-27",
+  "tarih": "2027-01-16",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir adam, ibadetine şüpheyle bakıyordu: Ya kabul olmuyorsa? Yaşlı bir hoca dedi: Sen kapıyı çalmaya devam et. Kabul etmek senin işin değil. Adam o gün anladı: Bizden gayret, Allah'tan kabul. Umutla devam etmek, kendi başına bir ibadettir.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "night",
+    "metin": "Bir adam, ibadetine şüpheyle bakıyordu: Ya kabul olmuyorsa?",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "w",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Yaşlı bir hoca dedi: Sen kapıyı çalmaya devam et.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "adam",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Kabul etmek senin işin değil.",
+    "karakterler": [
+     {
+      "k": "hoca",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Adam o gün anladı: Bizden gayret, Allah'tan kabul.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "cami",
+    "zaman": "dusk",
+    "metin": "Umutla devam etmek, kendi başına bir ibadettir.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "hoca",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "dua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-17-hikaye-28",
+  "tarih": "2027-01-17",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Köy kahvesinde herkes birbirini çekiştirirken yaşlı bir amca ayağa kalktı: Burada olmayanın arkasından konuşmayalım, ben onun yerine konuşmak istemem. Kahve bir an sustu, sonra başka bir şeyden bahsettiler. Dilini tutan, kalbini de korur.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Köy kahvesinde herkes birbirini çekiştirirken yaşlı bir amca ayağa kalktı: Burada olmayanın arkasından konuşmayalım, ben onun yerine konuşmak istemem.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "adam",
+      "y": "n",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Kahve bir an sustu, sonra başka bir şeyden bahsettiler.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "n",
+      "poz": "i"
+     },
+     {
+      "k": "dede",
+      "y": "n",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Dilini tutan, kalbini de korur.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-18-hikaye-29",
+  "tarih": "2027-01-18",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir adam, ömür boyu biriktirdiği malı kimseyle paylaşmadı. Vefat edince evinden çıkan tek şey bir bohça oldu. Oğlu dedi: Baba, yanına hiçbir şey alamamış. Ama komşusunu doyuran yaşlı adamın cenazesi kalabalıktı. Giden, sadece yaptığıyla gider.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "koy",
+    "zaman": "day",
+    "metin": "Bir adam, ömür boyu biriktirdiği malı kimseyle paylaşmadı.",
+    "karakterler": [
+     {
+      "k": "adam",
+      "y": "a",
+      "poz": "i",
+      "nesne": "para"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "sehir",
+    "zaman": "dusk",
+    "metin": "Vefat edince evinden çıkan tek şey bir bohça oldu.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "night",
+    "metin": "Oğlu dedi: Baba, yanına hiçbir şey alamamış.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Ama komşusunu doyuran yaşlı adamın cenazesi kalabalıktı.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "baba",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "adam",
+      "y": "h",
+      "poz": "i"
+     },
+     {
+      "k": "nine",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "koy",
+    "zaman": "dusk",
+    "metin": "Giden, sadece yaptığıyla gider.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "dua",
+     "yildiz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2027-01-19-hikaye-30",
+  "tarih": "2027-01-19",
+  "tur": "hikaye",
+  "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+  "metin": "Bir genç, hayatında her şeyin ters gittiğini düşünüyordu. Dedesi onu pencereye götürdü: Bak, ağaç rüzgârda eğiliyor ama kırılmıyor. Genç dedi ki: Neden? Dede: Çünkü kökü sağlam. Sen de kökünü, yani imanını ve dualarını sağlam tut. Fırtına geçer, sen ayakta kalırsın.",
+  "dogrulandi": true,
+  "not": "Kurgusal; peygamber ve sahabe canlandırması yok.",
+  "sahneler": [
+   {
+    "bg": "ic",
+    "zaman": "night",
+    "metin": "Bir genç, hayatında her şeyin ters gittiğini düşünüyordu.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "f"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Dedesi onu pencereye götürdü: Bak, ağaç rüzgârda eğiliyor ama kırılmıyor.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "n",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "s",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Genç dedi ki: Neden?",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     },
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "i"
+     }
+    ],
+    "fx": [
+     "soru"
+    ]
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Dede: Çünkü kökü sağlam.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "p"
+     },
+     {
+      "k": "genc",
+      "y": "t",
+      "poz": "i"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "bg": "ic",
+    "zaman": "day",
+    "metin": "Sen de kökünü, yani imanını ve dualarını sağlam tut.",
+    "karakterler": [
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "p"
+     }
+    ],
+    "fx": [
+     "fikir"
+    ]
+   },
+   {
+    "bg": "bahce",
+    "zaman": "day",
+    "metin": "Fırtına geçer, sen ayakta kalırsın.",
+    "karakterler": [
+     {
+      "k": "genc",
+      "y": "h",
+      "poz": "c"
+     },
+     {
+      "k": "dede",
+      "y": "h",
+      "poz": "c"
+     }
+    ],
+    "fx": [
+     "yildiz",
+     "dua"
+    ]
+   }
+  ]
+ }
 ]
