@@ -21,16 +21,19 @@ jobs:
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           shopt -s nullglob
           for f in out/*.mp4; do
             b=$(basename "$f" .mp4)
             [ -f "out/$b.txt" ] || continue
-            mkdir -p published && cp "$f" "published/$b.mp4"
-            git config user.name "islami-bot" && git config user.email "bot@users.noreply.github.com"
-            git add published && git commit -m "video $b" && git push
-            sleep 20
-            url="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/published/$b.mp4"
+            # video tek commitlik 'media' dalına konur; her seferinde üzerine yazılır, depo şişmez
+            rm -rf /tmp/media && mkdir /tmp/media && cp "$f" "/tmp/media/$b.mp4"
+            (cd /tmp/media && git init -q -b media && git config user.name islami-bot && git config user.email bot@users.noreply.github.com \
+              && git add . && git commit -q -m "video $b" \
+              && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" media)
+            sleep 15
+            url="https://raw.githubusercontent.com/${{ github.repository }}/media/$b.mp4"
             python publish_instagram.py "$url" "out/$b.txt"
           done
       - uses: actions/upload-artifact@v4
