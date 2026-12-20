@@ -5,9 +5,11 @@ Gerekli ortam değişkeni: INSTAGRAM_ACCESS_TOKEN. İsteğe bağlı: INSTAGRAM_U
 AI_ETIKETI=true|false (varsayılan true: 'yapay zekâ ile üretildi' bildirimi)."""
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
-API = "https://graph.instagram.com/v21.0"
 TOKEN = os.environ["INSTAGRAM_ACCESS_TOKEN"]
 UID = os.environ.get("INSTAGRAM_USER_ID") or "me"
+# INSTAGRAM_USER_ID varsa: sistem kullanıcısı token'ı (Unified login) -> graph.facebook.com, yoksa Instagram Login -> graph.instagram.com
+SUAT = UID != "me"
+API = "https://graph.facebook.com/v21.0" if SUAT else "https://graph.instagram.com/v21.0"
 
 def call(method, path, params):
     params = dict(params, access_token=TOKEN)
@@ -37,7 +39,8 @@ def refresh_token():
 def main():
     video_url, caption_file = sys.argv[1], sys.argv[2]
     caption = open(caption_file, encoding="utf-8").read().strip()
-    refresh_token()
+    if not SUAT:
+        refresh_token()      # sistem kullanıcısı token'ı süresizdir, yenileme gerekmez
     p = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
     if os.environ.get("AI_ETIKETI", "true").lower() == "true":
         p["is_ai_generated"] = "true"
