@@ -1,0 +1,42 @@
+name: Günlük video
+on:
+  schedule:
+    - cron: "0 5 * * *"      # 08:00 İstanbul
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gunluk
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - run: python run_today.py
+      - name: Instagram'a paylaş
+        if: ${{ vars.AUTO_POST == 'true' }}
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+        run: |
+          shopt -s nullglob
+          for f in out/*.mp4; do
+            b=$(basename "$f" .mp4)
+            mkdir -p published && cp "$f" "published/$b.mp4"
+            git config user.name "islami-bot" && git config user.email "bot@users.noreply.github.com"
+            git add published && git commit -m "video $b" && git push
+            sleep 20
+            url="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/published/$b.mp4"
+            python publish_instagram.py "$url" "out/$b.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_id }}
+          path: |
+            out/*.mp4
+            out/*.txt
+          retention-days: 14
+          if-no-files-found: ignore
