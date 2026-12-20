@@ -1,53 +1,21 @@
 [
   {
-    "id": "2026-12-21-ayet-rad28",
+    "id": "2026-12-21-hikaye-01",
     "tarih": "2026-12-21",
-    "tur": "ayet",
-    "kaynak": "Ra'd 13/28 (Diyanet meali)",
-    "metin": "Onlar, inananlar ve kalpleri Allah'ı anmakla huzura kavuşanlardır. Biliniz ki, kalpler ancak Allah'ı anmakla huzur bulur.",
-    "dogrulandi": true
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Yaşlı bir bakkal, her akşam veresiye defterinden birkaç sayfa yırtıp sobaya atardı. Oğlu sordu: Baba, alacaklarımız boşa gitmiyor mu? Bakkal gülümsedi: Evladım, fakirin borcunu defterde tutmam. Ben onu Allah'a havale ederim. Yıllar sonra o mahallede en bereketli dükkân hep onunki oldu.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
   },
   {
-    "id": "2026-12-27-ayet-bakara153",
-    "tarih": "2026-12-27",
-    "tur": "ayet",
-    "kaynak": "Bakara 2/153 (Diyanet meali)",
-    "metin": "Ey iman edenler! Sabrederek ve namaz kılarak Allah'tan yardım dileyin. Şüphe yok ki, Allah sabredenlerle beraberdir.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2026-12-24-ayet-insirah5",
-    "tarih": "2026-12-24",
-    "tur": "ayet",
-    "kaynak": "İnşirah 94/5-6 (Diyanet meali)",
-    "metin": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2026-12-30-ayet-talak3",
-    "tarih": "2026-12-30",
-    "tur": "ayet",
-    "kaynak": "Talâk 65/3 (Diyanet meali)",
-    "metin": "Onu beklemediği yerden rızıklandırır. Kim Allah'a tevekkül ederse, O kendisine yeter. Şüphesiz Allah, emrini yerine getirendir. Allah, her şeye bir ölçü koymuştur.",
-    "dogrulandi": true
-  },
-  {
-    "id": "2027-01-07-ayet-zumer53",
-    "tarih": "2027-01-07",
-    "tur": "ayet",
-    "kaynak": "Zümer 39/53 (Diyanet meali - metin teyit bekliyor)",
-    "metin": "",
-    "dogrulandi": false,
-    "not": "Diyanet'in güncel meal metni kaynaktan teyit edilemedi; farklı mealler birbirinden ayrışıyor."
-  },
-  {
-    "id": "2026-12-31-ayet-asr103",
-    "tarih": "2026-12-31",
-    "tur": "ayet",
-    "kaynak": "Asr 103/1-3 (Diyanet meali - metin teyit bekliyor)",
-    "metin": "",
-    "dogrulandi": false,
-    "not": "Diyanet meal metni arama sonuçlarında görülemedi."
+    "id": "2026-12-22-hikaye-02",
+    "tarih": "2026-12-22",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Genç bir doktor, nöbette yorgunluktan ağlayacak hale geldi. Yaşlı hemşire omzuna dokundu: Hatırla, bugün birinin duasını aldın mı? Doktor düşündü. Sabah, ameliyat ettiği çocuğun annesi ona sarılıp teşekkür etmişti. O gün anladı: Yorgunluk geçer, edilen dua kalır.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
   },
   {
     "id": "2026-12-22-hadis-niyet",
@@ -59,6 +27,77 @@
     "not": "Kitap/bab referansı teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
   },
   {
+    "id": "2026-12-23-hikaye-03",
+    "tarih": "2026-12-23",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "İki komşu yıllardır küstü. Kar yağdığı sabah biri, ötekinin kapısındaki karı sessizce kürekledi. Öteki camdan gördü ve utandı. Akşam elinde sıcak çorbayla kapıyı çaldı. Hiç konuşmadan sarıldılar. Kırgınlığı bitiren, uzun cümleler değil, küçük bir iyilikti.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-24-hikaye-04",
+    "tarih": "2026-12-24",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Çiftçi her sabah tarlaya giderken yolda bir taşı kenara atardı. Biri sordu: Bu yol senin tarlana gidiyor, kimin için uğraşıyorsun? Çiftçi dedi ki: Bir gün çocuklar ya da yolcular bu yoldan geçecek. Ben göremesem de, bir ayağı takılmasın isterim. Hayır, görmesen de büyür.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-25-hikaye-05",
+    "tarih": "2026-12-25",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Küçük Elif, annesinin namaz kıldığını her gün izlerdi. Bir gün seccadeyi kendi odasına sürükledi. Anne sordu: Ne yapıyorsun? Elif dedi: Sen yoruldun diye bana da bir yer lazım. Anne ağladı. Çocuğa en çok anlatılan söz değil, gösterilen örnek öğretiyormuş.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-21-ayet-rad28",
+    "tarih": "2026-12-25",
+    "tur": "ayet",
+    "kaynak": "Ra'd 13/28 (Diyanet meali)",
+    "metin": "Onlar, inananlar ve kalpleri Allah'ı anmakla huzura kavuşanlardır. Biliniz ki, kalpler ancak Allah'ı anmakla huzur bulur.",
+    "dogrulandi": true
+  },
+  {
+    "id": "2026-12-26-hikaye-06",
+    "tarih": "2026-12-26",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir tüccar, kervanla çölü geçerken suyu bitti. Yanındaki köylü son matarasını ona uzattı. Tüccar sordu: Kendin içmeyecek misin? Köylü dedi: Ben bu yolu bilirim, kuyuya yarın varırım. Tüccar yıllar sonra o köye bir kuyu ve çeşme yaptırdı. İyilik, geri dönmek için yol bulur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-27-hikaye-07",
+    "tarih": "2026-12-27",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Öğretmen, sınıfa bir bardak su getirdi ve sordu: Sizce ağırlığı ne kadar? Kimi yüz gram dedi, kimi iki yüz. Öğretmen dedi: Önemli olan ne kadar tuttuğunuz. Bir dakika tutarsanız kolay, bir saat tutarsanız kol ağrır. Dertler de böyle. Tutmayı bırakıp Allah'a bırakmayı öğrenin.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-28-hikaye-08",
+    "tarih": "2026-12-28",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Berber Hasan Usta, parası olmayan yaşlılara tıraşı ücretsiz yapardı ama hiç söylemezdi. Müşteri parayı uzattığında, hesap tamam, derdi. Vefat edince cenazesine mahallenin yarısı geldi. Kimse onun ne kadar zengin olduğunu bilmiyordu ama herkes ne kadar cömert olduğunu biliyordu.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-29-hikaye-09",
+    "tarih": "2026-12-29",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Genç adam iş bulamıyor, her gün umudunu biraz daha kaybediyordu. Dedesi ona bir tohum verdi: Bunu ek, ama her gün sula. Aylar sonra filiz çıktı. Dede güldü: Gördün mü? Sen toprağa güvendin, görmeden bekledin. Rabbine güvenmek de böyle. Yeter ki bekle ve çalış.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
     "id": "2026-12-29-hadis-kolaylik",
     "tarih": "2026-12-29",
     "tur": "hadis",
@@ -66,5 +105,245 @@
     "metin": "Kolaylaştırınız, zorlaştırmayınız. Müjdeleyiniz, ürkütmeyiniz.",
     "dogrulandi": false,
     "not": "Referans teyit edildi; çevirinin Diyanet çevirisi olduğu teyit edilmedi, kullanıcı onayı bekliyor."
+  },
+  {
+    "id": "2026-12-30-hikaye-10",
+    "tarih": "2026-12-30",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir kadın, kayıp cüzdanı sahibine ulaştırmak için üç gün şehri dolaştı. İçinde çok para vardı, kendisi ise zor geçiniyordu. Sahibi bulununca şaşırdı: Hiç mi düşünmedin? Kadın dedi: Düşündüm, ama emanet, taşıyana ağır gelir. Hafifleyince uyudum. Dürüstlük, huzurun anahtarıdır.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-31-hikaye-11",
+    "tarih": "2026-12-31",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir baba, oğluna sordu: Sabrın tadı nedir? Oğul bilemedi. Baba ona acı bir ilaç içirdi, sonra iyileşince hediye verdi. Dedi ki: Sabır, başta acıdır ama sonunda şifadır. Bugün yaşadığın zorluk, yarın şükredeceğin bir nimetin başlangıcı olabilir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-31-ayet-asr103",
+    "tarih": "2026-12-31",
+    "tur": "ayet",
+    "kaynak": "Asr 103/1-3 (Diyanet meali - metin teyit bekliyor)",
+    "metin": "",
+    "dogrulandi": false,
+    "not": "Diyanet meal metni arama sonuçlarında görülemedi."
+  },
+  {
+    "id": "2027-01-01-hikaye-12",
+    "tarih": "2027-01-01",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Mahallenin fırıncısı her sabah ekmeklerin bir kısmını askıya asardı, ihtiyacı olan alsın diye. Bir gün çocuk geldi, utanarak aldı. Fırıncı görmezden geldi. Yıllar sonra o çocuk büyüdü, kendi dükkânının kapısına bir askı astı. Bir iyilik, zincir olur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-27-ayet-bakara153",
+    "tarih": "2027-01-01",
+    "tur": "ayet",
+    "kaynak": "Bakara 2/153 (Diyanet meali)",
+    "metin": "Ey iman edenler! Sabrederek ve namaz kılarak Allah'tan yardım dileyin. Şüphe yok ki, Allah sabredenlerle beraberdir.",
+    "dogrulandi": true
+  },
+  {
+    "id": "2027-01-02-hikaye-13",
+    "tarih": "2027-01-02",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Gençlerden biri her işine geç kalıyordu. Ustası ona saat hediye etti: Zamanı tutamazsın ama değerini bilebilirsin. Genç anladı: Vakit, bir daha geri gelmeyen emanet. O günden sonra namazını, işini, ailesini vaktinde yaptı. Hayatı yavaş yavaş düzene girdi.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-03-hikaye-14",
+    "tarih": "2027-01-03",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Köyün muhtarı, haksız yere suçlanan bir komşusunu savundu. Herkes ona kızdı. Muhtar dedi: Bugün susarsam yarın sıra bana gelir. Birkaç gün sonra gerçek ortaya çıktı. Köylüler özür diledi. Hakkı söylemek bazen zordur ama her zaman şereftir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-04-hikaye-15",
+    "tarih": "2027-01-04",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Küçük çocuk, annesinin eline bakıp sordu: Anne, ellerin neden böyle nasır? Anne dedi: Seni büyütürken oldu yavrum. Çocuk elini öptü. O günden sonra annesine bir kez bile ters konuşmadı. Anne duası, hiçbir şeyle satın alınamayan bir kalkandır.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-04-kandil-mirac",
+    "tarih": "2027-01-04",
+    "tur": "kandil",
+    "kaynak": "Genel kandil mesajı (özgün metin)",
+    "metin": "Miraç Kandili'niz mübarek olsun. Bu gece kalbimizi yeniden namaza, duaya ve iyiliğe çevirelim. Bir kardeşimizi arayalım, birine hayır dua edelim. Allah dualarımızı kabul etsin.",
+    "dogrulandi": true,
+    "not": "Hadis/ayet iddiası içermez."
+  },
+  {
+    "id": "2027-01-05-hikaye-16",
+    "tarih": "2027-01-05",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir adam, her gün pişman olduğu günahları için Allah'ın affetmeyeceğini düşünüyordu. Yaşlı bir imam ona dedi: Kapı hiç kapanmadı, sen kapıya hiç gelmedin. Adam o gece abdest aldı, ilk kez içten dua etti. Sabah hafiflemişti. Tövbe, geç kalmamış olanların yoludur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-06-hikaye-17",
+    "tarih": "2027-01-06",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir öğrenci, hocasına sordu: Bunca ilim, neden kibirlendirmiyor sizi? Hoca dedi: Dolu başak eğilir. Ben ne kadar öğrendiysem, o kadar bilmediğimi gördüm. Öğrenci o gün ilim ile tevazunun kardeş olduğunu anladı.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-07-hikaye-18",
+    "tarih": "2027-01-07",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Yetim bir kız, bayram sabahı mahallede kapı kapı dolaşıp gülümsedi. Kimse ona bir şey vermedi ama komşu teyze elini tuttu: Bu bayram bizimle olursun. O gün kızın yüzünden gülümseme hiç silinmedi. Bazen en büyük hediye, yanında biri olduğunu hissettirmektir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-07-ayet-zumer53",
+    "tarih": "2027-01-07",
+    "tur": "ayet",
+    "kaynak": "Zümer 39/53 (Diyanet meali - metin teyit bekliyor)",
+    "metin": "",
+    "dogrulandi": false,
+    "not": "Diyanet'in güncel meal metni kaynaktan teyit edilemedi; farklı mealler birbirinden ayrışıyor."
+  },
+  {
+    "id": "2027-01-08-hikaye-19",
+    "tarih": "2027-01-08",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir kervancı, hırsızların kendisini soymasından korkuyordu. Yaşlı bir derviş dedi: Sen tedbirini al, sonra Allah'a tevekkül et. Kervancı kapıyı kilitledi, deveyi bağladı, sonra rahat uyudu. Tevekkül, tedbirsizlik değil; tedbirin ardından gelen huzurdur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-24-ayet-insirah5",
+    "tarih": "2027-01-08",
+    "tur": "ayet",
+    "kaynak": "İnşirah 94/5-6 (Diyanet meali)",
+    "metin": "Şüphesiz güçlükle beraber bir kolaylık vardır.",
+    "dogrulandi": true
+  },
+  {
+    "id": "2027-01-09-hikaye-20",
+    "tarih": "2027-01-09",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir işçi, patronundan fazla para almak yerine mesaiyi eksiksiz yaptı. Patron sordu: Neden bu kadar titizsin? İşçi dedi: Ben burada Allah'ın huzurunda da çalışıyorum. Patron düşündü ve ona ortaklık teklif etti. Helal kazanç, hem rızık hem güvendir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-10-hikaye-21",
+    "tarih": "2027-01-10",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Yaşlı bir kadın, camiye her gün yürüyerek gelirdi. Bir genç sordu: Neden araba kullanmıyorsun? Kadın dedi: Adımlarım da sevaba yazılır, ben onları saymayı severim. Genç o gün sessizce saydı: Her adım bir niyet, her niyet bir yol. Güzel ahlak, küçük şeylerde saklıdır.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-11-hikaye-22",
+    "tarih": "2027-01-11",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Küçük bir çocuk, sokakta bulduğu kediyi eve getirdi. Babası kızacak sandı ama gülümsedi: Merhamet eden, merhamet görür. Kediye süt verdiler. Kedi ertesi gün gitti ama çocuk bir şey öğrenmişti: Bir canlıyı doyurmak, kalbi de doyurur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-12-hikaye-23",
+    "tarih": "2027-01-12",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir adam, hasta komşusunu ziyarete gitti. Eli boştu, utandı. Komşu dedi: Gelmen yetti, ben sana bir şey borçlu değilim ama sen bana vakit borçlandın. Ziyaret, ilaçtan önce gelir. Bir hâl hatır sormanın değeri, hiçbir hediyeyle ölçülmez.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-13-hikaye-24",
+    "tarih": "2027-01-13",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir öğretmen, sınıftaki en sessiz öğrenciye her gün bir cümle söyledi: Sen çok değerlisin. Yıllar geçti. O öğrenci büyüyüp öğretmen oldu. Birine güzel söz söylemek, kendi geleceğini de aydınlatmak demektir. Güzel söz, sadaka gibidir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-14-hikaye-25",
+    "tarih": "2027-01-14",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Genç bir anne, çocuğu hasta olunca ilk kez şükrü hatırladı: Sağlık, ne büyük bir nimetmiş. İyileşince her sabah çocuğunun nefesini dinleyip hamd etti. Nimetin kıymeti, çoğu zaman kaybetmeden önce hatırlanmıyor. Şükretmek, elindekini görmektir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-15-hikaye-26",
+    "tarih": "2027-01-15",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "İki arkadaş yolda yürürken biri diğerinin hatasını yüzüne söyledi, sonra sarıldı. Dedi ki: Seni kırmak için değil, düzelmen için söyledim. Öteki önce kızdı, sonra teşekkür etti. Samimi nasihat, dostluğun en değerli hediyesidir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2026-12-30-ayet-talak3",
+    "tarih": "2027-01-15",
+    "tur": "ayet",
+    "kaynak": "Talâk 65/3 (Diyanet meali)",
+    "metin": "Onu beklemediği yerden rızıklandırır. Kim Allah'a tevekkül ederse, O kendisine yeter. Şüphesiz Allah, emrini yerine getirendir. Allah, her şeye bir ölçü koymuştur.",
+    "dogrulandi": true
+  },
+  {
+    "id": "2027-01-16-hikaye-27",
+    "tarih": "2027-01-16",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir adam, ibadetine şüpheyle bakıyordu: Ya kabul olmuyorsa? Yaşlı bir hoca dedi: Sen kapıyı çalmaya devam et. Kabul etmek senin işin değil. Adam o gün anladı: Bizden gayret, Allah'tan kabul. Umutla devam etmek, kendi başına bir ibadettir.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-17-hikaye-28",
+    "tarih": "2027-01-17",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Köy kahvesinde herkes birbirini çekiştirirken yaşlı bir amca ayağa kalktı: Burada olmayanın arkasından konuşmayalım, ben onun yerine konuşmak istemem. Kahve bir an sustu, sonra başka bir şeyden bahsettiler. Dilini tutan, kalbini de korur.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-18-hikaye-29",
+    "tarih": "2027-01-18",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir adam, ömür boyu biriktirdiği malı kimseyle paylaşmadı. Vefat edince evinden çıkan tek şey bir bohça oldu. Oğlu dedi: Baba, yanına hiçbir şey alamamış. Ama komşusunu doyuran yaşlı adamın cenazesi kalabalıktı. Giden, sadece yaptığıyla gider.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
+  },
+  {
+    "id": "2027-01-19-hikaye-30",
+    "tarih": "2027-01-19",
+    "tur": "hikaye",
+    "kaynak": "Kurgusal ibretlik hikâye (özgün metin)",
+    "metin": "Bir genç, hayatında her şeyin ters gittiğini düşünüyordu. Dedesi onu pencereye götürdü: Bak, ağaç rüzgârda eğiliyor ama kırılmıyor. Genç dedi ki: Neden? Dede: Çünkü kökü sağlam. Sen de kökünü, yani imanını ve dualarını sağlam tut. Fırtına geçer, sen ayakta kalırsın.",
+    "dogrulandi": true,
+    "not": "Kurgusal; peygamber ve sahabe canlandırması yok."
   }
 ]
